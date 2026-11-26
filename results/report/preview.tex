@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{booktabs,longtable,pgfplots}
+\pgfplotsset{compat=1.18}
+\newcommand{\fbssdatadir}{plots/data}
+\begin{document}
+\section*{FBSS experiments (preview)}
+Medians over the random frames of each setting. $^\dagger$: certificate failed for at least one frame; $^*$: $\sigma$ raised; --: not run or no successful run.
+\begin{table}[ht]\centering\small
+\caption{Gaussian frames, Parseval preconditioning, $\sigma = 2$, $n = 10m$.}
+\input{tables/main_G_P.tex}
+\end{table}
+{\small
+\input{tables/sweep_G_P.tex}
+}
+\begin{table}[ht]\centering\small
+\caption{Gaussian frames, no preconditioning, $\sigma = 3.5$, $n = 100m$.}
+\input{tables/main_G_S.tex}
+\end{table}
+{\small
+\input{tables/sweep_G_S.tex}
+}
+\begin{table}[ht]\centering\small
+\caption{Hyperbolic-cross Fourier frames, Parseval preconditioning, $\sigma = 2$, $n = 10m$.}
+\input{tables/main_H_P.tex}
+\end{table}
+{\small
+\input{tables/sweep_H_P.tex}
+}
+\begin{table}[ht]\centering\small
+\caption{Hyperbolic-cross Fourier frames, no preconditioning, $\sigma = 3.5$, $n = 100m$.}
+\input{tables/main_H_S.tex}
+\end{table}
+{\small
+\input{tables/sweep_H_S.tex}
+}
+\clearpage
+\begin{figure}[ht]\centering
+\input{plots/fig_G_P_main.tex}
+\caption{Running times, Gaussian frames, Parseval preconditioning, $\sigma = 2$, $n = 10m$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_G_P_small.tex}
+\caption{Running times for small sizes, Gaussian frames, Parseval preconditioning, $\sigma = 2$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_G_S_main.tex}
+\caption{Running times, Gaussian frames, no preconditioning, $\sigma = 3.5$, $n = 100m$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_G_S_small.tex}
+\caption{Running times for small sizes, Gaussian frames, no preconditioning, $\sigma = 3.5$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_H_P_main.tex}
+\caption{Running times, hyperbolic-cross Fourier frames ($d = 3$), Parseval preconditioning, $\sigma = 2$, $n = 10m$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_H_P_small.tex}
+\caption{Running times for small sizes, hyperbolic-cross Fourier frames ($d = 3$), Parseval preconditioning, $\sigma = 2$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_H_S_main.tex}
+\caption{Running times, hyperbolic-cross Fourier frames ($d = 3$), no preconditioning, $\sigma = 3.5$, $n = 100m$.}
+\end{figure}
+\begin{figure}[ht]\centering
+\input{plots/fig_H_S_small.tex}
+\caption{Running times for small sizes, hyperbolic-cross Fourier frames ($d = 3$), no preconditioning, $\sigma = 3.5$.}
+\end{figure}
+\end{document}

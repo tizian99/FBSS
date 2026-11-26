@@ -1,0 +1,15 @@
+\providecommand{\fbssdatadir}{plots/data}
+\begin{tikzpicture}
+\begin{loglogaxis}[
+  width=0.9\linewidth, height=0.6\linewidth,
+  xlabel={$m$}, ylabel={time [s]},
+  grid=major, legend cell align=left, legend style={font=\small},
+  legend pos=north west,
+  % Gaussian frames, Parseval preconditioning, $\sigma = 2$, n = 10 m
+]
+\addplot[blue, solid, mark=*] table[x=m, y=time] {\fbssdatadir/G_P_r10_FBSS.dat};
+\addlegendentry{FBSS}
+\addplot[red, dashed, mark=square*] table[x=m, y=time] {\fbssdatadir/G_P_r10_BSS.dat};
+\addlegendentry{BSS}
+\end{loglogaxis}
+\end{tikzpicture}

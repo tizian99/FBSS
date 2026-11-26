@@ -1,0 +1,31 @@
+\providecommand{\fbssdatadir}{plots/data}
+\begin{tikzpicture}
+\begin{loglogaxis}[
+  width=0.62\linewidth, height=0.55\linewidth,
+  xlabel={$m$}, ylabel={time [s]},
+  grid=major, legend cell align=left, legend style={font=\small},
+  legend pos=outer north east,
+  % hyperbolic-cross Fourier frames, Parseval preconditioning, $\sigma = 2$, small sizes, d = 3
+]
+\addplot[blue, solid, mark=*] table[x=m, y=time] {\fbssdatadir/H_P_small_r10_FBSS.dat};
+\addlegendentry{FBSS, $n = 10m$}
+\addplot[blue, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/H_P_small_r10_BSS.dat};
+\addlegendentry{BSS, $n = 10m$}
+\addplot[red, solid, mark=*] table[x=m, y=time] {\fbssdatadir/H_P_small_r20_FBSS.dat};
+\addlegendentry{FBSS, $n = 20m$}
+\addplot[red, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/H_P_small_r20_BSS.dat};
+\addlegendentry{BSS, $n = 20m$}
+\addplot[teal, solid, mark=*] table[x=m, y=time] {\fbssdatadir/H_P_small_r40_FBSS.dat};
+\addlegendentry{FBSS, $n = 40m$}
+\addplot[teal, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/H_P_small_r40_BSS.dat};
+\addlegendentry{BSS, $n = 40m$}
+\addplot[orange, solid, mark=*] table[x=m, y=time] {\fbssdatadir/H_P_small_r80_FBSS.dat};
+\addlegendentry{FBSS, $n = 80m$}
+\addplot[orange, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/H_P_small_r80_BSS.dat};
+\addlegendentry{BSS, $n = 80m$}
+\addplot[violet, solid, mark=*] table[x=m, y=time] {\fbssdatadir/H_P_small_r120_FBSS.dat};
+\addlegendentry{FBSS, $n = 120m$}
+\addplot[violet, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/H_P_small_r120_BSS.dat};
+\addlegendentry{BSS, $n = 120m$}
+\end{loglogaxis}
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+nohup.out
+results_quick/
+results/outcomes/
+results/partial/
+results/logs/
+results/report/preview.aux

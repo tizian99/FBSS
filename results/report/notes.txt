@@ -1,0 +1,201 @@
+Marks in the tables:
+  dagger: the certificate of Theorem 2.3 failed for at least one frame of the setting
+  *     : sigma was raised (kappa >= 3.5) for at least one frame
+  --    : not run, or no successful run
+
+All values are medians over the random frames of a setting:
+  G-P-m100-n1000                     BSS 5 ok; FBSS 5 ok
+  G-P-m100-n2000                     BSS 5 ok; FBSS 5 ok
+  G-P-m100-n4000                     BSS 5 ok; FBSS 5 ok
+  G-P-m100-n8000                     BSS 5 ok; FBSS 5 ok
+  G-P-m100-n12000                    BSS 5 ok; FBSS 5 ok
+  G-P-m200-n2000                     BSS 5 ok; FBSS 5 ok
+  G-P-m200-n4000                     BSS 5 ok; FBSS 5 ok
+  G-P-m200-n8000                     BSS 5 ok; FBSS 5 ok
+  G-P-m200-n16000                    BSS 5 ok; FBSS 5 ok
+  G-P-m200-n24000                    BSS 5 ok; FBSS 5 ok
+  G-P-m300-n3000                     BSS 5 ok; FBSS 5 ok
+  G-P-m300-n6000                     BSS 5 ok; FBSS 5 ok
+  G-P-m300-n12000                    BSS 5 ok; FBSS 5 ok
+  G-P-m300-n24000                    BSS 5 ok; FBSS 5 ok
+  G-P-m300-n36000                    BSS 5 ok; FBSS 5 ok
+  G-P-m400-n4000                     BSS 5 ok; FBSS 5 ok
+  G-P-m400-n8000                     BSS 5 ok; FBSS 5 ok
+  G-P-m400-n16000                    BSS 5 ok; FBSS 5 ok
+  G-P-m400-n32000                    BSS 5 ok; FBSS 5 ok
+  G-P-m400-n48000                    BSS 5 ok; FBSS 5 ok
+  G-P-m500-n5000                     BSS 5 ok; FBSS 5 ok
+  G-P-m500-n10000                    BSS 5 ok; FBSS 5 ok
+  G-P-m500-n20000                    BSS 5 ok; FBSS 5 ok
+  G-P-m500-n40000                    BSS 5 ok; FBSS 5 ok
+  G-P-m500-n60000                    BSS 5 ok; FBSS 5 ok
+  G-P-m600-n6000                     BSS 5 ok; FBSS 5 ok
+  G-P-m600-n12000                    BSS 5 ok; FBSS 5 ok
+  G-P-m600-n24000                    BSS 5 ok; FBSS 5 ok
+  G-P-m600-n48000                    BSS 5 ok; FBSS 5 ok
+  G-P-m600-n72000                    BSS 5 ok; FBSS 5 ok
+  G-P-m800-n8000                     BSS 5 ok; FBSS 5 ok
+  G-P-m800-n16000                    BSS 5 ok; FBSS 5 ok
+  G-P-m800-n32000                    BSS 5 ok; FBSS 5 ok
+  G-P-m800-n64000                    BSS 5 ok; FBSS 5 ok
+  G-P-m800-n96000                    BSS 5 ok; FBSS 5 ok
+  G-P-m1000-n10000                   BSS 5 ok; FBSS 5 ok
+  G-P-m1000-n20000                   BSS 5 ok; FBSS 5 ok
+  G-P-m1000-n40000                   BSS 5 ok; FBSS 5 ok
+  G-P-m1000-n80000                   BSS 5 ok; FBSS 5 ok
+  G-P-m1000-n120000                  BSS 5 ok; FBSS 5 ok
+  G-S-m100-n5000                     BSS 5 ok; FBSS 5 ok
+  G-S-m100-n10000                    BSS 5 ok; FBSS 5 ok
+  G-S-m100-n15000                    BSS 5 ok; FBSS 5 ok
+  G-S-m100-n20000                    BSS 5 ok; FBSS 5 ok
+  G-S-m200-n10000                    BSS 5 ok; FBSS 5 ok
+  G-S-m200-n20000                    BSS 5 ok; FBSS 5 ok
+  G-S-m200-n30000                    BSS 5 ok; FBSS 5 ok
+  G-S-m200-n40000                    BSS 5 ok; FBSS 5 ok
+  G-S-m300-n15000                    BSS 5 ok; FBSS 5 ok
+  G-S-m300-n30000                    BSS 5 ok; FBSS 5 ok
+  G-S-m300-n45000                    BSS 5 ok; FBSS 5 ok
+  G-S-m300-n60000                    BSS 5 ok; FBSS 5 ok
+  G-S-m400-n20000                    BSS 5 ok; FBSS 5 ok
+  G-S-m400-n40000                    BSS 5 ok; FBSS 5 ok
+  G-S-m400-n60000                    BSS 5 ok; FBSS 5 ok
+  G-S-m400-n80000                    BSS 5 ok; FBSS 5 ok
+  G-S-m500-n25000                    BSS 5 ok; FBSS 5 ok
+  G-S-m500-n50000                    BSS 5 ok; FBSS 5 ok
+  G-S-m500-n75000                    BSS 5 ok; FBSS 5 ok
+  G-S-m500-n100000                   BSS 5 ok; FBSS 5 ok
+  G-S-m600-n30000                    BSS 5 ok; FBSS 5 ok
+  G-S-m600-n60000                    BSS 5 ok; FBSS 5 ok
+  G-S-m600-n90000                    BSS 5 ok; FBSS 5 ok
+  G-S-m600-n120000                   BSS 5 ok; FBSS 5 ok
+  G-S-m800-n40000                    BSS 5 ok; FBSS 5 ok
+  G-S-m800-n80000                    BSS 5 ok; FBSS 5 ok
+  G-S-m800-n120000                   BSS 5 ok; FBSS 5 ok
+  G-S-m800-n160000                   BSS 5 ok; FBSS 5 ok
+  G-S-m1000-n50000                   BSS 3 ok; FBSS 3 ok
+  G-S-m1000-n100000                  BSS 3 ok; FBSS 3 ok
+  G-S-m1000-n150000                  BSS 3 ok; FBSS 3 ok
+  G-S-m1000-n200000                  BSS 3 ok; FBSS 3 ok
+  H-P-d2-R64-m865-n8650              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R8-m111-n1110               BSS 5 ok; FBSS 5 ok
+  H-P-d3-R8-m111-n2220               BSS 5 ok; FBSS 5 ok
+  H-P-d3-R8-m111-n4440               BSS 5 ok; FBSS 5 ok
+  H-P-d3-R8-m111-n8880               BSS 5 ok; FBSS 5 ok
+  H-P-d3-R8-m111-n13320              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R12-m243-n2430              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R12-m243-n4860              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R12-m243-n9720              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R12-m243-n19440             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R12-m243-n29160             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R16-m375-n3750              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R16-m375-n7500              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R16-m375-n15000             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R16-m375-n30000             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R16-m375-n45000             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R20-m543-n5430              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R20-m543-n10860             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R20-m543-n21720             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R20-m543-n43440             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R20-m543-n65160             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R24-m759-n7590              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R24-m759-n15180             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R24-m759-n30360             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R24-m759-n60720             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R24-m759-n91080             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R28-m923-n9230              BSS 5 ok; FBSS 5 ok
+  H-P-d3-R28-m923-n18460             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R28-m923-n36920             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R28-m923-n73840             BSS 5 ok; FBSS 5 ok
+  H-P-d3-R28-m923-n110760            BSS 5 ok; FBSS 5 ok
+  H-P-d3-R30-m1055-n10550            BSS 5 ok; FBSS 5 ok
+  H-P-d3-R30-m1055-n21100            BSS 5 ok; FBSS 5 ok
+  H-P-d3-R30-m1055-n42200            BSS 5 ok; FBSS 5 ok
+  H-P-d3-R30-m1055-n84400            BSS 5 ok; FBSS 5 ok
+  H-P-d3-R30-m1055-n126600           BSS 5 ok; FBSS 5 ok
+  H-P-d4-R16-m817-n8170              BSS 5 ok; FBSS 5 ok
+  H-P-d5-R12-m911-n9110              BSS 5 ok; FBSS 5 ok
+  H-P-d6-R10-m749-n7490              BSS 5 ok; FBSS 5 ok
+  H-S-d2-R64-m865-n86500             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R8-m111-n5550               BSS 5 ok; FBSS 5 ok
+  H-S-d3-R8-m111-n11100              BSS 5 ok; FBSS 5 ok
+  H-S-d3-R8-m111-n16650              BSS 5 ok; FBSS 5 ok
+  H-S-d3-R8-m111-n22200              BSS 5 ok; FBSS 5 ok
+  H-S-d3-R12-m243-n12150             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R12-m243-n24300             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R12-m243-n36450             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R12-m243-n48600             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R16-m375-n18750             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R16-m375-n37500             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R16-m375-n56250             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R16-m375-n75000             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R20-m543-n27150             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R20-m543-n54300             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R20-m543-n81450             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R20-m543-n108600            BSS 5 ok; FBSS 5 ok
+  H-S-d3-R24-m759-n37950             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R24-m759-n75900             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R24-m759-n113850            BSS 5 ok; FBSS 5 ok
+  H-S-d3-R24-m759-n151800            BSS 5 ok; FBSS 5 ok
+  H-S-d3-R28-m923-n46150             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R28-m923-n92300             BSS 5 ok; FBSS 5 ok
+  H-S-d3-R28-m923-n138450            BSS 5 ok; FBSS 5 ok
+  H-S-d3-R28-m923-n184600            BSS 5 ok; FBSS 5 ok
+  H-S-d3-R30-m1055-n52750            BSS 3 ok; FBSS 3 ok
+  H-S-d3-R30-m1055-n105500           BSS 3 ok; FBSS 3 ok
+  H-S-d3-R30-m1055-n158250           BSS 3 ok; FBSS 3 ok
+  H-S-d3-R30-m1055-n211000           BSS 3 ok; FBSS 3 ok
+  H-S-d4-R16-m817-n81700             BSS 5 ok; FBSS 5 ok
+  H-S-d5-R12-m911-n91100             BSS 5 ok; FBSS 5 ok
+  H-S-d6-R10-m749-n74900             BSS 5 ok; FBSS 5 ok
+  G-P-m1500-n15000                   BSS 5 ok; FBSS 5 ok
+  G-P-m2000-n20000                   BSS 3 ok; FBSS 3 ok
+  G-P-m3000-n30000                   BSS 3 ok; FBSS 3 ok
+  G-P-m4000-n40000                   BSS 1 ok; FBSS 1 ok
+  G-S-m1500-n150000                  BSS 3 ok; FBSS 3 ok
+  G-S-m2000-n200000                  BSS 3 ok; FBSS 3 ok
+  G-S-m3000-n300000                  BSS 1 ok; FBSS 1 ok
+  G-S-m4000-n400000                  BSS 1 ok; FBSS 1 ok
+  H-P-d2-R128-m2069-n20690           BSS 3 ok; FBSS 3 ok
+  H-P-d3-R40-m1655-n16550            BSS 3 ok; FBSS 3 ok
+  H-P-d3-R48-m2231-n22310            BSS 3 ok; FBSS 3 ok
+  H-P-d3-R64-m3391-n33910            BSS 1 ok; FBSS 1 ok
+  H-P-d3-R72-m4135-n41350            BSS 1 ok; FBSS 1 ok
+  H-P-d4-R32-m2953-n29530            BSS 3 ok; FBSS 3 ok
+  H-P-d5-R24-m3871-n38710            BSS 1 ok; FBSS 1 ok
+  H-S-d2-R128-m2069-n206900          BSS 3 ok; FBSS 3 ok
+  H-S-d3-R40-m1655-n165500           BSS 3 ok; FBSS 3 ok
+  H-S-d3-R48-m2231-n223100           BSS 3 ok; FBSS 3 ok
+  H-S-d3-R64-m3391-n339100           BSS 1 ok; FBSS 1 ok
+  H-S-d3-R72-m4135-n413500           BSS 1 ok; FBSS 1 ok
+  H-S-d4-R32-m2953-n295300           BSS 1 ok; FBSS 1 ok
+  H-S-d5-R24-m3871-n387100           BSS 1 ok; FBSS 1 ok
+  G-P-m8000-n80000                   FBSS 3 ok
+  G-P-m12000-n120000                 FBSS 3 ok
+  G-P-m16000-n160000                 FBSS 3 ok
+  H-P-d2-R512-m11073-n110730         FBSS 1 ok
+  H-P-d3-R128-m9387-n93870           FBSS 3 ok
+  H-P-d3-R153-m12021-n120210         FBSS 3 ok
+  H-P-d3-R188-m16011-n160110         FBSS 1 ok
+  H-P-d4-R64-m9921-n99210            FBSS 3 ok
+  H-P-d6-R32-m12165-n121650          FBSS 3 ok
+  G-S-m6000-n600000                  FBSS 3 ok
+  G-S-m8000-n800000                  FBSS 3 ok
+  G-S-m12000-n1200000                FBSS 3 ok
+  G-S-m16000-n1600000                FBSS 1 ok
+  H-S-d2-R512-m11073-n1107300        FBSS 1 ok
+  H-S-d3-R96-m6235-n623500           FBSS 3 ok
+  H-S-d3-R128-m9387-n938700          FBSS 3 ok
+  H-S-d3-R153-m12021-n1202100        FBSS 1 ok
+  H-S-d3-R188-m16011-n1601100        FBSS 1 ok
+  H-S-d4-R64-m9921-n992100           FBSS 3 ok
+  G-P-m6000-n60000                   BSS 1 ok; FBSS 1 ok
+  H-P-d3-R96-m6235-n62350            BSS 1 ok; FBSS 1 ok
+
+Code versions (SHA-256 of fbss_gpu.py, fbss_new.py, fbss_tridiag.py, eigh_lean.py):
+  36313db2b83bf459: 1543 runs, 2026-11-16 14:48:05 to 2026-11-18 20:44:29; fbss_gpu.py a3fcfe2b264f, fbss_new.py 7f43fae25462, fbss_tridiag.py f9d1648ff307, eigh_lean.py a91cad529e0e, fbss_frames.py b47726a3e92e, run_experiments.py a9ec182f57fa
+
+Runs with warnings (all warnings are stored in results.jsonl):
+  H-P-d2-R512-m11073-n110730 #0 FBSS: 1 warning(s), e.g. Memory budget: lowered Skips_max 1988 -> 497, lowrank_max 6643 -> 0, chunk 1024 -> 112 (slower, same result).
+
+Precision: "mixed" for both algorithms; bss_gpu keeps A on the device in single precision,
+FBSS on the host in double precision (field A_storage).

@@ -1,0 +1,27 @@
+\providecommand{\fbssdatadir}{plots/data}
+\begin{tikzpicture}
+\begin{loglogaxis}[
+  width=0.62\linewidth, height=0.55\linewidth,
+  xlabel={$m$}, ylabel={time [s]},
+  grid=major, legend cell align=left, legend style={font=\small},
+  legend pos=outer north east,
+  % Gaussian frames, no preconditioning, $\sigma = 3.5$, small sizes
+]
+\addplot[blue, solid, mark=*] table[x=m, y=time] {\fbssdatadir/G_S_small_r50_FBSS.dat};
+\addlegendentry{FBSS, $n = 50m$}
+\addplot[blue, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/G_S_small_r50_BSS.dat};
+\addlegendentry{BSS, $n = 50m$}
+\addplot[red, solid, mark=*] table[x=m, y=time] {\fbssdatadir/G_S_small_r100_FBSS.dat};
+\addlegendentry{FBSS, $n = 100m$}
+\addplot[red, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/G_S_small_r100_BSS.dat};
+\addlegendentry{BSS, $n = 100m$}
+\addplot[teal, solid, mark=*] table[x=m, y=time] {\fbssdatadir/G_S_small_r150_FBSS.dat};
+\addlegendentry{FBSS, $n = 150m$}
+\addplot[teal, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/G_S_small_r150_BSS.dat};
+\addlegendentry{BSS, $n = 150m$}
+\addplot[orange, solid, mark=*] table[x=m, y=time] {\fbssdatadir/G_S_small_r200_FBSS.dat};
+\addlegendentry{FBSS, $n = 200m$}
+\addplot[orange, dashed, mark=square*, mark options={solid}] table[x=m, y=time] {\fbssdatadir/G_S_small_r200_BSS.dat};
+\addlegendentry{BSS, $n = 200m$}
+\end{loglogaxis}
+\end{tikzpicture}
